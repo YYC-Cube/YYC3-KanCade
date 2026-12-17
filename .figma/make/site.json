@@ -1,0 +1,11 @@
+{
+  "title": "p;lk/jl",
+  "description": "A redesigned website with a custom-font home screen and clear, readable typography throughout, making its content easier to explore.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
