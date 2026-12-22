@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-50%25-yellow)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 KanCade 是原 KanCade 娱乐门户的重设计版工作区：多标签浏览器式界面 + 侧栏分区（Games / Music / Movies / Clai / Chat / VMs 等），内置来自原站归档的游戏目录（`src/kancade-archive.ts` 与 `public/archived-games/` gzip 归档），捆绑游戏经 `DecompressionStream` 解压后在沙箱 iframe 中运行。基于 React 19 + Vite 8 + Tailwind CSS 4。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
