@@ -1,11 +1,15 @@
 {
-  "title": "p;lk/jl",
-  "description": "A redesigned website with a custom-font home screen and clear, readable typography throughout, making its content easier to explore.",
+  "title": "KanCade · YYC³ 游戏大厅",
+  "description": "重新设计的游戏大厅与自定义主页，聚合游戏入口、快捷方式与公告。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
