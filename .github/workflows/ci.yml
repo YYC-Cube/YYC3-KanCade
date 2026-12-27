@@ -19,11 +19,11 @@ jobs:
     name: Type check · Unit tests · Build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: pnpm
@@ -45,7 +45,7 @@ jobs:
       # 产物按平台分流：官方 @v4 把非 github.com 的服务端判为 GHES 并直接报错；不能用 @v3（GitHub 在任务启动前就拒绝引用 @v3 的工作流）
       - name: Upload build artifact
         if: github.server_url == 'https://github.com'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: dist
           path: dist
