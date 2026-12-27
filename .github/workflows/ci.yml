@@ -42,8 +42,20 @@ jobs:
       - name: Production build
         run: pnpm run build
 
+      # 产物上传按平台分流：官方 actions/upload-artifact@v4 把非 github.com 的服务端一律判为 GHES 并直接报错，
+      # 而 @v3 自 2025-01-30 起在 GitHub 已停用。Gitea 原生实现的是 v3 产物接口，所以 Gitea 走 v3、GitHub 保持 v4。
       - name: Upload build artifact
+        if: github.server_url == 'https://github.com'
         uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+          retention-days: 7
+          if-no-files-found: error
+
+      - name: Upload build artifact (Gitea)
+        if: github.server_url != 'https://github.com'
+        uses: actions/upload-artifact@v3
         with:
           name: dist
           path: dist
